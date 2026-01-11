@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us - DareDevilRiders</title>
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #111;
+      color: #fff;
+    }
+
+    header {
+      background: #222;
+      padding: 15px 20px;
+    }
+
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      font-size: 24px;
+      font-weight: bold;
+      color: #ff4500;
+      text-decoration: none;
+    }
+
+    .nav-links {
+      list-style: none;
+      display: flex;
+      gap: 20px;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: white;
+      font-size: 16px;
+      transition: 0.3s;
+    }
+
+    .nav-links a:hover {
+      color: #ff4500;
+    }
+
+
+    .about-hero {
+      background: linear-gradient(to bottom, rgba(0, 0, 0, 0.6), #000),
+        url("images/About.jpg") no-repeat center/cover;
+      height: 300px;
+      display: flex;
+      margin-top: 50px;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      color: white;
+    }
+
+    .about-hero h1 {
+      font-size: 50px;
+      color: #ff4500;
+    }
+
+
+    .about-section {
+      padding: 50px 15%;
+      text-align: center;
+    }
+
+    .about-section h2 {
+      color: #ff4500;
+      margin-bottom: 20px;
+      font-size: 32px;
+    }
+
+    .about-section p {
+      line-height: 1.6;
+      font-size: 18px;
+      color: #ddd;
+    }
+
+
+    .team {
+      padding: 50px 10%;
+      text-align: center;
+    }
+
+    .team h2 {
+      color: #ff4500;
+      margin-bottom: 30px;
+      font-size: 32px;
+    }
+
+    .team-members {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+
+    .member {
+      background: #222;
+      padding: 20px;
+      border-radius: 12px;
+      width: 220px;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5);
+      transition: 0.3s;
+    }
+
+    .member:hover {
+      transform: translateY(-5px);
+    }
+
+    .member img {
+      width: 100%;
+      border-radius: 12px;
+      height: 200px;
+      object-fit: cover;
+    }
+
+    .member h3 {
+      margin: 10px 0 5px;
+      color: #ff6600;
+    }
+
+    .member p {
+      font-size: 14px;
+      color: #bbb;
+    }
+
+
+    .cta {
+      text-align: center;
+      padding: 40px 20px;
+      background: #ff4500;
+      color: white;
+      margin-top: 40px;
+    }
+
+    .cta h2 {
+      margin-bottom: 10px;
+    }
+
+    .cta a {
+      display: inline-block;
+      padding: 12px 25px;
+      background: white;
+      color: #ff4500;
+      font-weight: bold;
+      text-decoration: none;
+      border-radius: 6px;
+      transition: 0.3s;
+    }
+
+    .cta a:hover {
+      background: #222;
+      color: white;
+    }
+
+    footer {
+      background: #222;
+      padding: 15px;
+      text-align: center;
+      color: #aaa;
+      margin-top: 30px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <nav class="navbar">
+      <a href="" class="logo"> <img src="images/logo.jpg"  class="logo-img">DareDevilRiders</a>
+      <ul class="nav-links">
+        <li><a href="home.html">Home</a></li>
+        <li class="dropdown">
+          <a href="#">Tours ▼</a>
+          <ul class="dropdown-content">
+            <li><a href="pastTours.html">Past Tours</a></li>
+            <li><a href="FutureTours.html">Future Tours</a></li>
+          </ul>
+        </li>
+        <li><a href="login.html">Login</a></li>
+        <li><a href="registration.html">Register</a></li>
+        <li><a href="">About Us</a></li>
+      </ul>
+    </nav>
+  </header>
+
+ 
+  <section class="about-hero">
+    <h1>About Us</h1>
+  </section>
+
+  
+  <section class="about-section">
+    <h2>Welcome to DareDevilRiders</h2>
+    <p>
+      We are a passionate group of bikers and adventure seekers who believe that every road leads to a story.
+      At <strong>DareDevilRiders</strong>, we organize thrilling bike tours, long-distance rides, and unforgettable
+      travel experiences across nature’s most beautiful trails.
+      <br><br>
+      Our mission is simple: to bring together riders from different walks of life and share the joy of freedom,
+      adventure, and brotherhood on two wheels.
+    </p>
+  </section>
+
+  
+  <section class="team">
+    <h2>Best Visited Palace</h2>
+    <div class="team-members">
+      <div class="member">
+        <img src="images/Goa.jpg" alt="">
+        <h3>Goa</h3>
+        <p>Famous for beaches, nightlife & water sports</p>
+      </div>
+      <div class="member">
+        <img src="images/jaipur.jpg" alt="">
+        <h3>Jaipur</h3>
+        <p>Heritage forts, palaces & vibrant culture</p>
+      </div>
+      <div class="member">
+        <img src="images/kerela.webp" alt="Rider 3">
+        <h3>Kerala</h3>
+        <p>Backwaters, houseboats & greenery</p>
+      </div>
+    </div>
+  </section>
+
+  
+  <section class="cta">
+    <h2>Ready to Ride With Us?</h2>
+    <p>Join DareDevilRiders today and be part of an unforgettable journey!</p>
+    <a href="registration.html">Join Now</a>
+  </section>
+
+  <footer>
+    <p>Developed By Ankita Deshmukh © 2025</p>
+  </footer>
+
+</body>
+
+</html>

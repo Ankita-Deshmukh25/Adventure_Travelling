@@ -1,0 +1,167 @@
+<html>
+
+<head>
+  <title>Login Page</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .form-container {
+      max-width: 400px;
+      margin: 100px auto;
+      padding: 25px;
+      background: #ffffff;
+      border-radius: 10px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+      text-align: left;
+    }
+
+
+    .form-container h2 {
+      text-align: center;
+      margin-bottom: 20px;
+      color: #222;
+      font-size: 24px;
+    }
+
+
+    .form-container label {
+      display: block;
+      margin-bottom: 6px;
+      font-weight: bold;
+      color: #444;
+    }
+
+
+    .form-container input[type="text"],
+    .form-container input[type="password"] {
+      width: 100%;
+      padding: 10px;
+      margin-bottom: 18px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      font-size: 14px;
+      outline: none;
+      transition: border-color 0.3s;
+    }
+
+    .form-container input[type="text"]:focus,
+    .form-container input[type="password"]:focus {
+      border-color: #ff9800;
+      box-shadow: 0 0 5px rgba(255, 152, 0, 0.5);
+    }
+
+
+    .form-container input[type="checkbox"] {
+      margin-right: 8px;
+    }
+
+
+    .form-container button {
+      width: 100%;
+      padding: 12px;
+      background: #ff9800;
+      border: none;
+      border-radius: 6px;
+      color: #000;
+      font-size: 16px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+
+    .form-container button:hover {
+      background: #e68900;
+      color: #fff;
+    }
+
+
+    .form-container p {
+      text-align: center;
+      margin-top: 15px;
+      font-size: 14px;
+    }
+
+    .form-container a {
+      color: #ff9800;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .form-container a:hover {
+      text-decoration: underline;
+    }
+  </style>
+
+</head>
+
+<body>
+
+  <header>
+    <nav class="navbar">
+      <a href="" class="logo"> <img src="images/logo.jpg"  class="logo-img">DareDevilRiders</a>
+      <ul class="nav-links">
+        <li><a href="home.html">Home</a></li>
+        <li class="dropdown">
+          <a href="#">Tours ▼</a>
+          <ul class="dropdown-content">
+            <li><a href="pastTours.html">Past Tours</a></li>
+            <li><a href="FutureTours.html">Future Tours</a></li>
+          </ul>
+        </li>
+        <li><a href="">Login</a></li>
+        <li><a href="registration.html">Register</a></li>
+        <li><a href="About.html">About Us</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="form-container">
+    <h2>Login</h2>
+    <form id="loginForm">
+      <label for="username"><b>User Name:</b></label>
+      <input type="text" id="username" placeholder="Enter Username">
+
+      <label for="password"><b>Password:</b></label>
+      <input type="password" id="password" placeholder="Enter Password">
+
+      <label>
+        <input type="checkbox" id="terms"> I accept Terms & Conditions
+      </label>
+
+      <button type="submit"><b>Login</b></button>
+      <p>Don’t have an account? <a href="registration.html">Register here</a></p>
+    </form>
+  </section>
+
+  <footer>
+    <p>Developed By Ankita Deshmukh © 1225</p>
+  </footer>
+  <script>
+    document.getElementById("loginForm").addEventListener("submit", function (event) {
+      event.preventDefault();
+
+      let username = document.getElementById("username").value.trim();
+      let password = document.getElementById("password").value.trim();
+      let terms = document.getElementById("terms").checked;
+
+
+
+      // Validation
+      if (username === "" || password === "") {
+        alert("⚠️ Please fill in both Username and Password.");
+        return;
+      }
+
+      if (!terms) {
+        alert("⚠️ Please accept Terms & Conditions before login.");
+        return;
+      }
+
+
+      alert("✅ Login Successful!\nWelcome, " + username + " 🚴‍♀️");
+
+      window.location.href = "home.html";
+    });
+  </script>
+</body>
+
+</html>
