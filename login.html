@@ -1,167 +1,210 @@
-<html>
-
+<!DOCTYPE html>
+<html lang="en">
 <head>
-  <title>Login Page</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DareDevilRiders | Login</title>
+
+  <!-- Main CSS -->
   <link rel="stylesheet" href="style.css">
+
+  <!-- Page Specific CSS -->
   <style>
-    .form-container {
-      max-width: 400px;
-      margin: 100px auto;
-      padding: 25px;
-      background: #ffffff;
-      border-radius: 10px;
-      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
-      text-align: left;
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      font-family: "Segoe UI", Tahoma, sans-serif;
+      background: linear-gradient(to right, #ece9e6, #ffffff);
     }
 
+    .login-wrapper {
+      flex: 1;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      margin-top: 90px;
+    }
 
-    .form-container h2 {
+    .login-card {
+      background: #fff;
+      padding: 30px;
+      width: 100%;
+      max-width: 420px;
+      border-radius: 14px;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+    }
+
+    .login-card h2 {
       text-align: center;
       margin-bottom: 20px;
       color: #222;
-      font-size: 24px;
     }
 
+    .form-group {
+      margin-bottom: 15px;
+    }
 
-    .form-container label {
+    .form-group label {
       display: block;
-      margin-bottom: 6px;
-      font-weight: bold;
+      font-weight: 600;
+      margin-bottom: 5px;
       color: #444;
     }
 
-
-    .form-container input[type="text"],
-    .form-container input[type="password"] {
+    .form-group input {
       width: 100%;
       padding: 10px;
-      margin-bottom: 18px;
-      border: 1px solid #ccc;
       border-radius: 6px;
+      border: 1px solid #ccc;
       font-size: 14px;
-      outline: none;
-      transition: border-color 0.3s;
+      transition: border-color 0.3s, box-shadow 0.3s;
     }
 
-    .form-container input[type="text"]:focus,
-    .form-container input[type="password"]:focus {
+    .form-group input:focus {
       border-color: #ff9800;
-      box-shadow: 0 0 5px rgba(255, 152, 0, 0.5);
+      box-shadow: 0 0 6px rgba(255, 152, 0, 0.5);
+      outline: none;
     }
 
+    .terms {
+      display: flex;
+      align-items: center;
+      font-size: 14px;
+      margin: 10px 0;
+    }
 
-    .form-container input[type="checkbox"] {
+    .terms input {
       margin-right: 8px;
     }
 
-
-    .form-container button {
+    .login-btn {
       width: 100%;
       padding: 12px;
-      background: #ff9800;
       border: none;
       border-radius: 6px;
+      background: #ff9800;
       color: #000;
       font-size: 16px;
       font-weight: bold;
       cursor: pointer;
-      transition: background 0.3s;
+      transition: background 0.3s, color 0.3s;
     }
 
-    .form-container button:hover {
+    .login-btn:hover {
       background: #e68900;
       color: #fff;
     }
 
-
-    .form-container p {
+    .login-footer {
       text-align: center;
       margin-top: 15px;
       font-size: 14px;
     }
 
-    .form-container a {
+    .login-footer a {
       color: #ff9800;
       text-decoration: none;
       font-weight: bold;
     }
 
-    .form-container a:hover {
+    .login-footer a:hover {
       text-decoration: underline;
     }
   </style>
-
 </head>
 
 <body>
 
-  <header>
-    <nav class="navbar">
-      <a href="" class="logo"> <img src="images/logo.jpg"  class="logo-img">DareDevilRiders</a>
-      <ul class="nav-links">
-        <li><a href="home.html">Home</a></li>
-        <li class="dropdown">
-          <a href="#">Tours ▼</a>
-          <ul class="dropdown-content">
-            <li><a href="pastTours.html">Past Tours</a></li>
-            <li><a href="FutureTours.html">Future Tours</a></li>
-          </ul>
-        </li>
-        <li><a href="">Login</a></li>
-        <li><a href="registration.html">Register</a></li>
-        <li><a href="About.html">About Us</a></li>
-      </ul>
-    </nav>
-  </header>
+<!-- ================= HEADER ================= -->
+<header>
+  <nav class="navbar">
+    <a href="index.html" class="logo">
+      <img src="images/logo.jpg" class="logo-img" alt="Logo">
+      DareDevilRiders
+    </a>
 
-  <section class="form-container">
-    <h2>Login</h2>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+
+      <li class="dropdown">
+        <a href="#">Tours ▼</a>
+        <ul class="dropdown-content">
+          <li><a href="pastTours.html">Past Tours</a></li>
+          <li><a href="FutureTours.html">Future Tours</a></li>
+        </ul>
+      </li>
+
+      <li><a href="login.html" class="active">Login</a></li>
+      <li><a href="registration.html">Register</a></li>
+      <li><a href="About.html">About Us</a></li>
+    </ul>
+  </nav>
+</header>
+
+<!-- ================= LOGIN SECTION ================= -->
+<div class="login-wrapper">
+  <div class="login-card">
+
+    <h2>Login to Your Account</h2>
+
     <form id="loginForm">
-      <label for="username"><b>User Name:</b></label>
-      <input type="text" id="username" placeholder="Enter Username">
 
-      <label for="password"><b>Password:</b></label>
-      <input type="password" id="password" placeholder="Enter Password">
+      <div class="form-group">
+        <label for="username">Username</label>
+        <input type="text" id="username" name="username" placeholder="Enter your username">
+      </div>
 
-      <label>
-        <input type="checkbox" id="terms"> I accept Terms & Conditions
-      </label>
+      <div class="form-group">
+        <label for="password">Password</label>
+        <input type="password" id="password" name="password" placeholder="Enter your password">
+      </div>
 
-      <button type="submit"><b>Login</b></button>
-      <p>Don’t have an account? <a href="registration.html">Register here</a></p>
+      <div class="terms">
+        <input type="checkbox" id="terms">
+        <label for="terms">I agree to the Terms & Conditions</label>
+      </div>
+
+      <button type="submit" class="login-btn">Login</button>
+
+      <div class="login-footer">
+        Don’t have an account?
+        <a href="registration.html">Create one</a>
+      </div>
+
     </form>
-  </section>
+  </div>
+</div>
 
-  <footer>
-    <p>Developed By Ankita Deshmukh © 1225</p>
-  </footer>
-  <script>
-    document.getElementById("loginForm").addEventListener("submit", function (event) {
-      event.preventDefault();
+<!-- ================= FOOTER ================= -->
+<footer>
+  <p>Developed By Ankita Deshmukh © 2025</p>
+</footer>
 
-      let username = document.getElementById("username").value.trim();
-      let password = document.getElementById("password").value.trim();
-      let terms = document.getElementById("terms").checked;
+<!-- ================= SCRIPT ================= -->
+<script>
+document.getElementById("loginForm").addEventListener("submit", function (event) {
+  event.preventDefault();
 
+  let username = document.getElementById("username").value.trim();
+  let password = document.getElementById("password").value.trim();
+  let terms = document.getElementById("terms").checked;
 
+  if (username === "" || password === "") {
+    alert("⚠️ Please enter both username and password.");
+    return;
+  }
 
-      // Validation
-      if (username === "" || password === "") {
-        alert("⚠️ Please fill in both Username and Password.");
-        return;
-      }
+  if (!terms) {
+    alert("⚠️ Please accept the Terms & Conditions.");
+    return;
+  }
 
-      if (!terms) {
-        alert("⚠️ Please accept Terms & Conditions before login.");
-        return;
-      }
+  alert("✅ Login Successful! Welcome, " + username + " 🚴‍♀️");
+  window.location.href = "index.html";
+});
+</script>
 
-
-      alert("✅ Login Successful!\nWelcome, " + username + " 🚴‍♀️");
-
-      window.location.href = "home.html";
-    });
-  </script>
 </body>
-
 </html>
